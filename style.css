@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #FDF4AF;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    text-align: justify;
+    color: #333;
+}
+
+#getDataBtn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#getDataBtn:hover {
+    background-color: #A5E9DD;
+    color: white;
+}
+
+#produkData {
+    margin-top: 20px;
+}
+
+#messageOutput {
+    color: red;
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
