@@ -1,7 +1,7 @@
 const messageOutput = document.getElementById('messageOutput');
 
 document.getElementById('getDataBtn').addEventListener('click', function() {
-    fetch('https://jsonplaceholder.typ.com/posts')
+    fetch('https://jsonplaceholder.typicode.com/posts')
         .then(response => {
             if (!response.ok) {
                 throw new Error('Ralat sambungan: ' + response.status);
